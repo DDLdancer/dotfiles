@@ -1,4 +1,4 @@
-alias glg="git log --stat --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(magenta)%d%C(reset)%n''          %C(bold yellow)%s%C(reset) %C(dim white)- %an%C(reset)' --all"
+alias glg="git log --stat --graph --abbrev-commit --decorate --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(magenta)%d%C(reset)%n''          %C(bold yellow)%s%C(reset) %C(dim white)- %an%C(reset)'"
 alias gst="git status"
 
 alias gco="git checkout"
