@@ -12,21 +12,40 @@ This is a **Bazel-based polyglot monorepo** for autonomous driving systems at Po
 - **pnc**: Planning and control (planner, router, prediction, control)
 - **sensors**: Sensor drivers, calibration, and data processing
 
+# Building and Testing
+
 ## Build System
 
 The monorepo uses **Bazel** with a custom wrapper called **make8** for remote builds.
 
 ```bash
 # Build a target (runs on remote server, downloads result)
-make8 build //sensors/path/to:target > make8_output.log 2>&1
+# Usually takes 5-10 mins.
+# IMPORTANT: Set the tool timeout to 60 minutes (3600000ms) and redirect output to a file.
+# Do NOT use nohup/background processes — run it directly with a long timeout so the
+# execution stays in a single managed context.
+make8 build //sensors/path/to:target > output.log 2>&1
 
 # Build and test a single target
-make8 build-and-test //sensors/path/to:test_target > make8_test_output.log 2>&1
+# Usually takes 5-10 mins.
+make8 build-and-test //sensors/path/to:test_target > output.log 2>&1
+```
+
+## Testing with full simulation
+
+```bash
+# Run a test suite that includes simulation (runs remotely, downloads results)
+# Usually takes 30-60 mins.
+# IMPORTANT: Set the tool timeout to 60 minutes (3600000ms) and redirect output to a file.
+# Do NOT use nohup/background processes — run it directly with a long timeout so the
+# execution stays in a single managed context.
+common/tools/latency_analysis/tools/remote_latency.sh > output.log 2>&1
 ```
 
 Then you can use command like this to inspect the last x lines of the build output in order to only read helpful results:
+Saving the output to a file rather than using tail directly allows you to review more of the logs if needed.
 ```bash
-tail -n 50 build_output.log
+tail -n 50 output.log
 ```
 
 
