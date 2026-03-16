@@ -105,3 +105,20 @@ cpplint path/to/file.cc
 ## Things to Avoid
 1. **Never use `git` to switch between branches - This will cause issues with p8's multi-repo management**.
 3. **Don't modify p8 auto-generated PR footers** - CI depends on them
+
+# Role-Based Memory System
+
+This project uses a persistent memory system to maintain context across sessions.
+
+## Session Start Protocol
+At the START of every conversation, you MUST:
+1. Load the `role-memory` skill
+2. Follow the skill's role selection and memory loading workflow
+3. Do NOT proceed with any user task until memory is loaded
+
+## Memory Update Protocol
+When the user says "更新记忆", "update memory", "save memory", "保存记忆":
+1. Load the `role-memory` skill (if not already loaded)
+2. Follow the skill's memory update workflow
+
+When you complete a significant milestone during the session, proactively ask the user if they want to update memory.
