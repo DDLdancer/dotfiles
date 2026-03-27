@@ -22,9 +22,6 @@
 [submodule "vim-plugin/vim-gitgutter"]
 	path = submodules/vim-plugin/vim-gitgutter
 	url = https://github.com/airblade/vim-gitgutter.git
-[submodule "vim-plugin/ctrlp.vim"]
-	path = submodules/vim-plugin/ctrlp.vim
-	url = https://github.com/ctrlpvim/ctrlp.vim.git
 [submodule "vim-plugin/vim-polyglot"]
 	path = submodules/vim-plugin/vim-polyglot
 	url = https://github.com/sheerun/vim-polyglot.git
@@ -37,3 +34,9 @@
 [submodule "submodules/alacritty-theme"]
 	path = submodules/alacritty-theme
 	url = https://github.com/alacritty/alacritty-theme
+[submodule "submodules/vim-plugin/fzf"]
+	path = submodules/vim-plugin/fzf
+	url = https://github.com/junegunn/fzf.git
+[submodule "submodules/vim-plugin/fzf.vim"]
+	path = submodules/vim-plugin/fzf.vim
+	url = https://github.com/junegunn/fzf.vim.git
