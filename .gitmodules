@@ -40,3 +40,6 @@
 [submodule "submodules/vim-plugin/fzf.vim"]
 	path = submodules/vim-plugin/fzf.vim
 	url = https://github.com/junegunn/fzf.vim.git
+[submodule "submodules/vim-plugin/markdown-preview.vim"]
+	path = submodules/vim-plugin/markdown-preview.vim
+	url = https://github.com/iamcco/markdown-preview.vim.git
