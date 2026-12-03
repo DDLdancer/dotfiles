@@ -5,6 +5,6 @@ export EDITOR=/usr/bin/vim
 . /usr/share/autojump/autojump.sh
 
 # login with tmux
-if [[ -z "$TMUX"  ]] && [ "$SSH_CONNECTION" != ""  ]; then
+if [[ -z "$TMUX"  ]] && [ "$SSH_CONNECTION" != ""  ] && [[ ! "$LAUNCHED" == "vscode" ]]; then
    tmux attach || tmux new
 fi
