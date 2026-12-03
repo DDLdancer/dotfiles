@@ -31,8 +31,10 @@
         ~/.vim/pack/default/start/nerdtree: submodules/vim-plugin/nerdtree
         ~/.vim/pack/default/start/nerdtree-git-plugin: submodules/vim-plugin/nerdtree-git-plugin
         ~/.vim/pack/default/start/vim-gitgutter: submodules/vim-plugin/vim-gitgutter
-        ~/.vim/pack/default/start/ctrlp.vim: submodules/vim-plugin/ctrlp.vim
+        ~/.vim/pack/default/start/fzf: submodules/vim-plugin/fzf
+        ~/.vim/pack/default/start/fzf.vim: submodules/vim-plugin/fzf.vim
         ~/.vim/pack/default/start/vim-polyglot: submodules/vim-plugin/vim-polyglot
+        ~/.vim/pack/default/start/markdown-preview.vim: submodules/vim-plugin/markdown-preview.vim
 
 - create:
         - ~/downloads

@@ -79,12 +79,22 @@ set background=dark
 
 " 2.NERDTree
 " Start NERDTree and put the cursor back in the other window.
-autocmd VimEnter * NERDTree | wincmd p
+" autocmd VimEnter * NERDTree | wincmd p
 " Close the tab if NERDTree is the only window remaining in it.
-autocmd BufEnter * if winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | quit | endif
+" autocmd BufEnter * if winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | quit | endif
 " Open the existing NERDTree on each new tab.
-autocmd BufWinEnter * if getcmdwintype() == '' | silent NERDTreeMirror | endif
+" autocmd BufWinEnter * if getcmdwintype() == '' | silent NERDTreeMirror | endif
 
 " 3. vim-gitgutter
 " map "ghp" to GitGutterPreviewHunk
 map <leader>hp <Plug>(GitGutterPreviewHunk)
+
+" 4. fzf
+nnoremap <C-p> :Files<CR>
+nnoremap <leader>b :Buffers<CR>
+nnoremap <leader>rg :Rg<CR>
+
+" 5. markdown-preview.vim
+" Use <leader>mp to toggle markdown preview in browser
+nmap <leader>mp <Plug>MarkdownPreview
+nmap <leader>ms <Plug>StopMarkdownPreview
