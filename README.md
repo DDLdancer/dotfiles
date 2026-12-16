@@ -33,7 +33,7 @@ touch ~/.dotfiles/specified-settings.sh
 ├── ideavimrc                 # IdeaVim 配置（JetBrains） → ~/.ideavimrc
 ├── zshrc                     # Zsh 配置 → ~/.zshrc
 ├── tmux.conf                 # Tmux 配置 → ~/.tmux.conf
-├── gitconfig                 # Git 配置 → ~/.gitconfig
+├── gitconfig                 # Git 基础配置 → ~/.config/git/config
 ├── alacritty.toml            # Alacritty 终端配置
 ├── i3.conf                   # i3 窗口管理器配置
 ├── i3blocks.conf             # i3blocks 状态栏配置
@@ -75,7 +75,7 @@ touch ~/.dotfiles/specified-settings.sh
 | `vimrc` | `~/.vimrc` |
 | `zshrc` | `~/.zshrc` |
 | `tmux.conf` | `~/.tmux.conf` |
-| `gitconfig` | `~/.gitconfig` |
+| `gitconfig` | `~/.config/git/config` |
 | `alacritty.toml` | `~/.config/alacritty/alacritty.toml` |
 | `i3.conf` | `~/.config/i3/config` |
 | `i3blocks.conf` | `~/.config/i3blocks/config` |
@@ -86,6 +86,8 @@ touch ~/.dotfiles/specified-settings.sh
 | `submodules/zsh-plugin/*` | `~/.oh-my-zsh/custom/plugins/*` |
 | `submodules/alacritty-theme` | `~/.config/alacritty/themes` |
 | `submodules/i3blocks-contrib` | `~/.config/i3blocks` |
+
+本机专属 Git 配置（如工作邮箱、`maintenance.repo` 等）写入真实的 `~/.gitconfig`，不追踪；Git 会同时读取 `~/.config/git/config` 并以 `~/.gitconfig` 覆盖，`git config --global` 也不会再改写仓库文件。
 
 ## Vim 插件
 
