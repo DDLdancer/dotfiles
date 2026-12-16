@@ -1,0 +1,25 @@
+[/]
+default-show-menubar=false
+
+[profiles:]
+list=['b1dcc9dd-5262-4d8d-a863-c897e6d979b9', '9c8f65e6-1e17-4e7a-a5b8-747cb1f7d6b6']
+
+[profiles:/:9c8f65e6-1e17-4e7a-a5b8-747cb1f7d6b6]
+audible-bell=false
+background-color='rgb(31,31,31)'
+font='Cascadia Mono Semi-Bold 18.45'
+foreground-color='rgb(204,204,204)'
+palette=['rgb(0,0,0)', 'rgb(214,24,27)', 'rgb(106,153,85)', 'rgb(228,210,1)', 'rgb(86,156,214)', 'rgb(188,63,188)', 'rgb(78,201,176)', 'rgb(229,229,229)', 'rgb(102,102,102)', 'rgb(206,145,120)', 'rgb(181,206,168)', 'rgb(220,220,170)', 'rgb(156,220,254)', 'rgb(214,112,214)', 'rgb(156,220,254)', 'rgb(229,229,229)']
+use-system-font=false
+use-theme-colors=false
+visible-name='youcheng-4k'
+
+[profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+audible-bell=false
+background-color='rgb(31,31,31)'
+font='Cascadia Mono Semi-Bold 12'
+foreground-color='rgb(204,204,204)'
+palette=['rgb(0,0,0)', 'rgb(214,24,27)', 'rgb(106,153,85)', 'rgb(228,210,1)', 'rgb(86,156,214)', 'rgb(188,63,188)', 'rgb(78,201,176)', 'rgb(229,229,229)', 'rgb(102,102,102)', 'rgb(206,145,120)', 'rgb(181,206,168)', 'rgb(220,220,170)', 'rgb(156,220,254)', 'rgb(214,112,214)', 'rgb(156,220,254)', 'rgb(229,229,229)']
+use-system-font=false
+use-theme-colors=false
+visible-name='youcheng'

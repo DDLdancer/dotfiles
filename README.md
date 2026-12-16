@@ -35,6 +35,7 @@ touch ~/.dotfiles/specified-settings.sh
 ├── tmux.conf                 # Tmux 配置 → ~/.tmux.conf
 ├── gitconfig                 # Git 基础配置 → ~/.config/git/config
 ├── alacritty.toml            # Alacritty 终端配置
+├── gnome-terminal.dconf      # GNOME Terminal profile（i3 入口按屏幕选 profile）
 ├── i3.conf                   # i3 窗口管理器配置
 ├── i3blocks.conf             # i3blocks 状态栏配置
 ├── aria2.conf                # aria2 下载工具配置
@@ -45,7 +46,8 @@ touch ~/.dotfiles/specified-settings.sh
 │
 ├── scripts/                  # 辅助脚本
 │   ├── mouse-scroll.sh
-│   └── mouse-warp-on-focus.sh
+│   ├── mouse-warp-on-focus.sh
+│   └── terminal.sh           # 按 i3 当前屏幕选 GNOME Terminal profile
 │
 └── submodules/               # 所有 Git submodule
     ├── dotbot/               # Dotbot 本体
@@ -88,6 +90,10 @@ touch ~/.dotfiles/specified-settings.sh
 | `submodules/i3blocks-contrib` | `~/.config/i3blocks` |
 
 本机专属 Git 配置（如工作邮箱、`maintenance.repo` 等）写入真实的 `~/.gitconfig`，不追踪；Git 会同时读取 `~/.config/git/config` 并以 `~/.gitconfig` 覆盖，`git config --global` 也不会再改写仓库文件。
+
+### GNOME Terminal
+
+`gnome-terminal.dconf` 保存两个 profile（`youcheng` 2K 12pt / `youcheng-4k` 4K 18.45pt，均对齐 Alacritty `dark_plus` 配色）。`./install.sh` 通过 `dconf load /org/gnome/terminal/legacy/ < gnome-terminal.dconf` 导入；`i3.conf` 的 `$mod+Return` 调用 `scripts/terminal.sh`，按 i3 focused output 自动选择 profile。
 
 ## Vim 插件
 

@@ -5,6 +5,7 @@
 
 - shell:
          - [git submodule update --init --recursive, Installing submodules]
+         - [dconf load /org/gnome/terminal/legacy/ < gnome-terminal.dconf, Importing GNOME Terminal profiles]
 
 - clean: ['~']
 
